@@ -1,4 +1,4 @@
-# Sales-Performance-Dashboard-Excel-
+# Sales Performance Dashboard (Microsoft Excel)
 
 Project Overview
 
